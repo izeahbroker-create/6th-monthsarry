@@ -29,7 +29,7 @@ const reasons = [
 
 const memories = [
     { title: 'Our gala in little bagyo', desc: 'this is the time nga ga laag tas little bagyo kasama si ate and it is one of my core memorries.', img: 'memorries/memorry1.jpeg' }, // Replace with your .jpg file
-    { title: 'Our first Church date', desc: 'this is the time nga ning adto kus inyohang brgy fully of ka kulba and excited at the same time i love every momment every second sa kani nga adlawa.', img: 'memorries/memorry2.jpeg' }, // Replace with your .jpg file
+    { title: 'Our first Church date', desc: 'this is the time nga ning adto kus inyohang brgy full of ka kulba and excited at the same time i love every momment every second sa kani nga adlawa.', img: 'memorries/memorry2.jpeg' }, // Replace with your .jpg file
     { title: 'Favorite Trip', desc: 'this is the time nga ga pa falls ta and im so excited nga di maka himutang kung madayun ba and this is the time nga ga kaligo tas for the first time sa falls pne of my core memories about use.', img: 'memorries/memorry3.jpeg' } // Replace with your .jpg file
 ];
 
