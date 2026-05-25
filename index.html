@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Monthsary ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <div class="romantic-bg" id="hearts-container"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo hoverable" onclick="scrollToInfo('hero')">Our Story</div>
+            <div class="menu-toggle hoverable" id="mobile-menu-btn">
+                <span class="material-icons">menu</span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#story" class="hoverable">Story</a>
+                <a href="#timeline" class="hoverable">Timeline</a>
+                <a href="#gallery" class="hoverable">Gallery</a>
+                <a href="#reasons" class="hoverable">Reasons</a>
+                <a href="#letter" class="hoverable">Letter</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="reveal">
+                <h1 class="title">Happy Monthsary <span class="heart-pulse">❤️</span></h1>
+                <p class="subtitle">Every moment with you becomes a beautiful memory.</p>
+                <button class="btn hoverable" onclick="scrollToInfo('story')">
+                    Open Our Story <span class="material-icons">expand_more</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section id="countdown" class="section glass-section border-y">
+            <div class="reveal section-content center-flex col">
+                <h2 class="section-title">Time Together</h2>
+                <div class="countdown-container" id="countdown-container">
+                    <div class="cd-box"><span class="cd-val" id="cd-days">0</span><span class="cd-label">Days</span></div>
+                    <div class="cd-box"><span class="cd-val" id="cd-hours">0</span><span class="cd-label">Hours</span></div>
+                    <div class="cd-box"><span class="cd-val" id="cd-mins">0</span><span class="cd-label">Mins</span></div>
+                    <div class="cd-box"><span class="cd-val" id="cd-secs">0</span><span class="cd-label">Secs</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story & Timeline -->
+        <section id="story" class="section">
+            <div class="reveal text-center">
+                 <span class="material-icons section-icon">auto_stories</span>
+                 <h2 class="section-title">Our Story</h2>
+                 <div class="divider"></div>
+            </div>
+            <div id="timeline" class="timeline reveal-stagger">
+                 <!-- Injected dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section glass-section border-y">
+            <div class="reveal text-center">
+                 <span class="material-icons section-icon">photo_camera</span>
+                 <h2 class="section-title">Captured Moments</h2>
+            </div>
+            <div class="gallery-grid reveal-stagger" id="gallery-grid">
+                 <!-- Injected dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- Reasons -->
+        <section id="reasons" class="section">
+            <div class="reveal text-center">
+                 <span class="material-icons section-icon">favorite</span>
+                 <h2 class="section-title">8 Reasons I Love You</h2>
+            </div>
+            <div class="reasons-grid reveal-stagger" id="reasons-grid">
+                 <!-- Injected dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- Letter -->
+        <section id="letter" class="section center-flex reveal">
+            <div class="paper hoverable">
+                <div class="tape"></div>
+                <div class="letter-content">
+                    <p>My love,</p>
+                    <p>Thank you for every laugh, every smile, and every memory we've shared together. Every day with you feels special, and I look forward to creating more beautiful memories with you. You are the best chapter of my story, i love you so much lover always remember nga you ill always be you biggest supporter, your bff, your boyfriend,your therapist, your ka maritis, your husband. sorry if sometimes i don't show it enough. but i will always try. always amping dda sa cebu mintras wala pa tim asawa okay let god be our guide i miss you so much my love and happy 6th monthsary </p>
+                    <p class="letter-sign">Happy 6th Monthsary❤️<br><span>Yours Truly</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memories -->
+        <section id="memories" class="section border-t reveal">
+            <div class="text-center">
+                 <span class="material-icons section-icon">style</span>
+                 <h2 class="section-title">Unboxing Memories</h2>
+                 <p class="subtitle-sm mt-1">Pick a polaroid to open</p>
+            </div>
+            <div class="polaroid-grid reveal-stagger" id="polaroid-grid">
+                <!-- Injected dynamically via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Made with <span class="material-icons pulse">favorite</span> for the most special person</p>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal hidden" id="lightbox-modal">
+        <span class="close-btn hoverable" onclick="closeLightbox()"><span class="material-icons">close</span></span>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <div class="modal hidden" id="memory-modal">
+        <div class="memory-card" onclick="event.stopPropagation()">
+            <h3 id="memory-title">Title</h3>
+            <img id="memory-img" src="" alt="">
+            <p id="memory-desc">Desc</p>
+            <button class="btn hoverable" onclick="closeMemory()">Close Memory</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
